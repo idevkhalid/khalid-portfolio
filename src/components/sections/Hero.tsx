@@ -81,34 +81,39 @@ export const Hero = () => {
           className="flex-1 hidden md:flex items-center justify-center relative"
         >
           {/* Abstract App Mockup frame */}
-          <div className="relative w-[300px] h-[600px] rounded-[3rem] p-4 glass-panel border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.5)] z-20 overflow-hidden transform rotate-[-5deg] hover:rotate-0 transition-transform duration-700">
+          <div className="relative w-[300px] h-[600px] rounded-[3rem] p-4 glass-panel border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.5)] z-20 overflow-hidden transform rotate-[-5deg] hover:rotate-0 transition-transform duration-700 group">
             {/* Screen Inner */}
-            <div className="w-full h-full bg-dark-bg rounded-[2.25rem] overflow-hidden relative border border-white/5 flex flex-col justify-between p-6">
-              {/* App Fake Header */}
-              <div className="flex justify-between items-center mb-8">
-                <div className="w-12 h-4 rounded-full bg-white/10" />
-                <div className="w-8 h-8 rounded-full bg-neon-cyan/20 flex items-center justify-center">
-                  <div className="w-2 h-2 rounded-full bg-neon-cyan shadow-[0_0_8px_#00f0ff] animate-pulse" />
-                </div>
-              </div>
+            <div className="w-full h-full bg-dark-bg rounded-[2.25rem] overflow-hidden relative border border-white/5 flex flex-col items-center justify-center">
+              
+              {/* Khalid Personal Image */}
+              <img 
+                src="/khalid_image.jpeg" 
+                alt="Khalid Hussain" 
+                className="absolute inset-0 w-full h-full object-cover opacity-80 mix-blend-luminosity group-hover:mix-blend-normal group-hover:opacity-100 transition-all duration-700"
+              />
+              
+              {/* Grain/Glow Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-dark-bg via-transparent to-neon-purple/30 mix-blend-overlay pointer-events-none z-10"></div>
+              
+              {/* Gradient fade at bottom to blend with the card */}
+              <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-dark-bg to-transparent z-10 pointer-events-none"></div>
 
-              {/* Fake Code / Activity */}
-              <div className="space-y-4 mb-auto">
-                 <div className="w-3/4 h-6 rounded-md bg-white/5" />
-                 <div className="w-1/2 h-6 rounded-md bg-white/5" />
-                 <div className="w-full h-24 rounded-xl bg-gradient-to-br from-neon-cyan/20 to-neon-purple/20 border border-white/5" />
-              </div>
-
-              {/* Floating UI Elements inside */}
+              {/* Floating ID Card details */}
               <motion.div 
-                animate={{ y: [0, -10, 0] }} 
-                transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
-                className="absolute bottom-10 left-6 right-6 h-20 glass-panel rounded-2xl flex items-center justify-center border-neon-cyan/30"
+                initial={{ y: 20, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ duration: 0.8, delay: 0.8 }}
+                className="absolute bottom-6 left-6 right-6 glass-panel rounded-2xl p-4 border-neon-cyan/30 flex items-center justify-between z-20"
               >
-                <span className="text-neon-cyan font-bold tracking-widest uppercase text-sm drop-shadow-[0_0_5px_#00f0ff]">
-                  System Active
-                </span>
+                <div>
+                  <p className="text-white font-bold font-heading text-lg leading-tight">{content.hero.name}</p>
+                  <p className="text-neon-cyan text-xs font-mono tracking-widest uppercase mt-1">Lead Developer</p>
+                </div>
+                <div className="w-8 h-8 rounded-full bg-dark-bg flex items-center justify-center border border-neon-purple/50">
+                   <div className="w-2 h-2 rounded-full bg-neon-purple animate-pulse shadow-[0_0_10px_#7000ff]" />
+                </div>
               </motion.div>
+
             </div>
             {/* Notch */}
             <div className="absolute top-4 left-1/2 -translate-x-1/2 w-32 h-6 bg-black rounded-b-2xl z-30" />

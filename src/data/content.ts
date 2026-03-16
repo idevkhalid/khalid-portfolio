@@ -6,7 +6,7 @@ export const content = {
     description: "I am a passionate Mobile Application Developer specializing in Android development using Kotlin and cross-platform development using Flutter. I build scalable, user-friendly applications that solve real-world problems.",
   },
   about: {
-    description: "I have experience with Firebase, backend integration, and modern mobile development technologies. My goal is to craft digital experiences that not only look great but perform flawlessly.",
+    description: "I have experience with Firebase, Node.js, Laravel APIs, and modern mobile development technologies. My goal is to craft digital experiences that not only look great but perform flawlessly.",
     education: {
       degree: "Bachelor of Software Engineering",
       university: "Riphah International University",
@@ -14,9 +14,9 @@ export const content = {
     }
   },
   skills: [
-    { category: "Programming Languages", items: ["Kotlin", "Dart", "JavaScript", "C++"] },
-    { category: "Frameworks & Tech", items: ["Flutter", "Android SDK", "Firebase", "Node.js", "SQL"] },
-    { category: "Tools", items: ["Git", "GitHub"] }
+    { category: "Programming Languages", items: ["Kotlin", "Dart", "JavaScript", "PHP", "C++"] },
+    { category: "Frameworks & Tech", items: ["Flutter", "Android SDK", "Firebase", "Node.js", "Laravel", "SQL"] },
+    { category: "Tools", items: ["Git", "GitHub", "REST APIs"] }
   ],
   experience: [
     {
@@ -25,7 +25,7 @@ export const content = {
       duration: "6 Months",
       responsibilities: [
         "Assisted in developing mobile applications",
-        "Integrated APIs and Firebase services",
+        "Integrated REST APIs (Laravel & Node.js) and Firebase services",
         "Worked with development teams to implement features",
         "Used Git and GitHub for version control"
       ]
