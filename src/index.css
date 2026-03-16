@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #030712;
+  --color-dark-card: #111827;
+  --color-dark-muted: #9CA3AF;
+  --color-dark-text: #F9FAFB;
+  
+  --color-neon-cyan: #00f0ff;
+  --color-neon-purple: #7000ff;
+  --color-brand-primary: var(--color-neon-cyan);
+  --color-brand-secondary: var(--color-neon-purple);
+
+  --font-sans: 'Inter', sans-serif;
+  --font-heading: 'Outfit', sans-serif;
+
+  --animate-shine: shine 1.5s ease-out infinite;
+
+  @keyframes shine {
+    from {
+      transform: translateX(-150%) skewX(-45deg);
+    }
+    to {
+      transform: translateX(150%) skewX(-45deg);
+    }
+  }
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  html, body {
+    @apply bg-dark-bg text-dark-text antialiased selection:bg-neon-cyan/30 selection:text-neon-cyan m-0 p-0;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-panel {
+    @apply bg-white/5 backdrop-blur-xl border border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-neon-cyan to-neon-purple;
+  }
+
+  .text-outline {
+    -webkit-text-stroke: 1px rgba(255,255,255,0.2);
+  }
+}
